@@ -10,8 +10,8 @@
 <!-- 4-COLUMN STATS ROW (Borderless SVGs matching GitHub Dark #0d1117) -->
 <br>
 <p align="center">
-  <code><b><!-- REPOS -->10<!-- /REPOS --></b> &nbsp;REPOSITORIES </code>&nbsp;&nbsp;&nbsp;&nbsp;
-  <code><b><!-- CONTRIBUTIONS -->252<!-- /CONTRIBUTIONS --></b> &nbsp;CONTRIBUTIONS THIS YEAR </code>
+  <code><b><!-- REPOS -->11<!-- /REPOS --></b> &nbsp;REPOSITORIES </code>&nbsp;&nbsp;&nbsp;&nbsp;
+  <code><b><!-- CONTRIBUTIONS -->254<!-- /CONTRIBUTIONS --></b> &nbsp;CONTRIBUTIONS THIS YEAR </code>
 </p>
 
 <!-- SKILLS -->
@@ -40,13 +40,13 @@ I'm a Mumbai-based software developer focused on building local-first mobile app
 
 <p align="center"><code>03</code> &nbsp; <b>The year in commits</b></p>
 
-<p align="center"><img src="./assets/commits.svg?t=1796622667" alt="The year in commits"</p>
+<p align="center"><img src="./assets/commits.svg?t=1796722355" alt="The year in commits"</p>
 
 <br />
 
 <p align="center"><code>04</code> &nbsp; <b>Tools</b></p>
 
-<p align="center"><img src="./assets/tools.svg?t=1796622667" alt="Tools"</p>
+<p align="center"><img src="./assets/tools.svg?t=1796722355" alt="Tools"</p>
 
 <br/>
 
