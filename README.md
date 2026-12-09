@@ -55,7 +55,7 @@ I'm a Mumbai-based software developer focused on building local-first mobile app
 <p align="center">
   <a href="https://portfolio-vhx.vercel.app/" target="_blank"><img src="https://api.iconify.design/lucide/folder-code.svg?color=%238b949e&height=18" height="18" alt="portfolio" /> <b>Portfolio</b></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="./resume.pdf" target="_blank"><img src="https://api.iconify.design/lucide/file-text.svg?color=%238b949e&height=18" height="18" alt="resume" /> <b>Resume</b></a>
+  <a href="./assets/resume.pdf" target="_blank"><img src="https://api.iconify.design/lucide/file-text.svg?color=%238b949e&height=18" height="18" alt="resume" /> <b>Résumé</b></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://linkedin.com/in/vignesh-hegde-v78" target="_blank"><img src="https://api.iconify.design/lucide/linkedin.svg?color=%238b949e&height=18" height="18" alt="linkedin" /> <b>LinkedIn</b></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
