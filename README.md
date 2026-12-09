@@ -53,21 +53,13 @@ I'm a Mumbai-based software developer focused on building local-first mobile app
 <p align="center"><code>05</code> &nbsp; <b>Connect with me</b></p>
 
 <p align="center">
-  <a href="https://github.com/vigneshhx">
-    <img src="https://skillicons.dev/icons?i=github&theme=dark" height="32" alt="GitHub" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://linkedin.com/in/your-linkedin-handle">
-    <img src="https://skillicons.dev/icons?i=linkedin&theme=dark" height="32" alt="LinkedIn" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://x.com/your-x-handle">
-    <img src="https://skillicons.dev/icons?i=twitter&theme=dark" height="32" alt="X" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="mailto:your.email@example.com">
-    <img src="https://skillicons.dev/icons?i=gmail&theme=dark" height="32" alt="Email" />
-  </a>
+  <a href="https://portfolio-vhx.vercel.app/" target="_blank"><img src="https://api.iconify.design/lucide/folder-code.svg?color=%238b949e&height=18" height="18" alt="portfolio" /> <b>Portfolio</b></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="./resume.pdf" target="_blank"><img src="https://api.iconify.design/lucide/file-text.svg?color=%238b949e&height=18" height="18" alt="resume" /> <b>Resume</b></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://linkedin.com/in/vignesh-hegde-v78" target="_blank"><img src="https://api.iconify.design/lucide/linkedin.svg?color=%238b949e&height=18" height="18" alt="linkedin" /> <b>LinkedIn</b></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="mailto:hegdevignesh54@gmail.com"><img src="https://api.iconify.design/lucide/mail.svg?color=%238b949e&height=18" height="18" alt="email" /> <b>Email</b></a>
 </p>
 
 <br/>
